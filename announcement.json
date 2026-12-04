@@ -1,0 +1,14 @@
+{
+  "announcements": [
+    {
+      "id": "20261204-01",
+      "title": "公告源已切换到自建地址",
+      "content": "以后所有公告都发布在这个仓库的 announcement.json 里，改完提交即生效，10 分钟内自动同步。",
+      "level": "info",
+      "published_at": "2026-12-04 21:30"
+    }
+  ],
+  "latest_version": "3.3.1",
+  "download_url": "",
+  "release_notes": "3.3.1：新增券码核销、拼多多/闲鱼双平台切换，修复若干问题。"
+}
