@@ -2,8 +2,8 @@
   "announcements": [
     {
       "id": "20261204-01",
-      "title": "公告源已切换到自建地址",
-      "content": "以后所有公告都发布在这个仓库的 announcement.json 里，改完提交即生效，10 分钟内自动同步。",
+      "title": "公标题",
+      "content": "内容",
       "level": "info",
       "published_at": "2026-12-04 21:30"
     }
